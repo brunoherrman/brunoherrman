@@ -1,45 +1,47 @@
 # Bruno Herrman
 
-Software Engineering student exploring AI-assisted development, software architecture, automation and practical digital systems.
+Software Engineering student learning by building real projects.
 
-I use programming as a way to build, test and understand real-world applications. My focus is on learning software engineering with a practical mindset: clean structure, system design, automation, lightweight tools and AI-assisted workflows.
+I’m currently focused on Java, software architecture, clean project structure and AI-assisted development. I like using AI as a programming partner, but I also care about understanding what is happening behind the code: logic, design decisions, architecture and maintainability.
 
-I’m especially interested in how artificial intelligence can help developers prototype faster, organize code better and create useful applications with stronger architecture.
+I’m not here just to collect tutorials. I’m trying to build useful tools, break things, fix them, and slowly get better at thinking like a software engineer.
 
 ## About me
 
 - Software Engineering student
+- Currently studying Java
+- Interested in software architecture and backend logic
 - Experimenting with AI-assisted programming
-- Interested in software architecture and clean project structure
-- Building practical digital systems, tools and automation workflows
-- Learning through real projects, prototypes and applied problem-solving
+- Building small tools, prototypes and automation workflows
+- Learning through practice, mistakes and real projects
 
 ## Currently studying
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## Technologies of interest
+## Technologies I want to explore more
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-## Main focus
+## Main interests
 
 ![Software Architecture](https://img.shields.io/badge/Software%20Architecture-111111?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![AI Assisted Development](https://img.shields.io/badge/AI--Assisted%20Development-000000?style=for-the-badge&logo=openai&logoColor=white)
 ![Automation](https://img.shields.io/badge/Automation-1A1A1A?style=for-the-badge&logo=n8n&logoColor=white)
 ![Web Applications](https://img.shields.io/badge/Web%20Applications-222222?style=for-the-badge&logo=googlechrome&logoColor=white)
 
-## What I like to build
+## What I’m working on
 
-I like building tools and systems that solve practical problems.
+Right now, I’m focused on improving my programming fundamentals while also testing how AI can help with development workflows.
 
-My current interests include lightweight web applications, automation workflows, backend logic, AI-powered development experiments, project organization and software architecture patterns.
+My goal is to understand how to structure better projects, write cleaner code and build systems that make sense beyond just “it works”.
 
-## Learning mindset
+## Mindset
 
-I believe AI can be used as a powerful programming partner, but the developer still needs to understand structure, logic, architecture and decision-making.
-
-My goal is to become a better software engineer by combining traditional programming fundamentals with modern AI-assisted workflows.
+Build first.  
+Understand deeper.  
+Refactor later.  
+Keep improving.
